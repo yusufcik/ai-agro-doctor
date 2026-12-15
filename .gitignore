@@ -1,7 +1,0 @@
-node_modules
-dist
-android
-.env
-.env.local
-*.jks
-.dev.vars
