@@ -1,0 +1,8 @@
+name = "agro-doctor-api"
+main = "index.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+GEMINI_MODEL = "gemini-2.5-flash"
+RATE_LIMIT_MAX = "3"
+RATE_LIMIT_WINDOW_MIN = "10"
